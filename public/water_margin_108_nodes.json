@@ -1,0 +1,1816 @@
+[
+  {
+    "id": "h001",
+    "rank": 1,
+    "name": "宋江",
+    "nickname": "呼保义",
+    "aliases": [
+      "及时雨",
+      "孝义黑三郎",
+      "黑宋江"
+    ],
+    "star": "天魁星",
+    "star_group": "天罡星",
+    "original_identity": "济州郓城县押司",
+    "pre_liangshan_faction": "郓城/江州/梁山核心",
+    "liangshan_role": "总兵都头领",
+    "summary": "领袖型人物；以义气、人望和招安路线凝聚梁山",
+    "tags": [
+      "天罡核心",
+      "江州"
+    ]
+  },
+  {
+    "id": "h002",
+    "rank": 2,
+    "name": "卢俊义",
+    "nickname": "玉麒麟",
+    "aliases": [
+      "卢员外"
+    ],
+    "star": "天罡星",
+    "star_group": "天罡星",
+    "original_identity": "北京大名府员外",
+    "pre_liangshan_faction": "大名府/卢府",
+    "liangshan_role": "总兵都副头领",
+    "summary": "武艺高强、家资巨富，被吴用设计引上梁山",
+    "tags": [
+      "大名府",
+      "天罡核心"
+    ]
+  },
+  {
+    "id": "h003",
+    "rank": 3,
+    "name": "吴用",
+    "nickname": "智多星",
+    "aliases": [
+      "吴学究",
+      "加亮先生"
+    ],
+    "star": "天机星",
+    "star_group": "天罡星",
+    "original_identity": "乡村塾师、谋士",
+    "pre_liangshan_faction": "晁盖集团/梁山核心",
+    "liangshan_role": "掌管机密军师",
+    "summary": "梁山首席谋士，智取生辰纲、军政谋划核心",
+    "tags": [
+      "军师",
+      "天罡核心"
+    ]
+  },
+  {
+    "id": "h004",
+    "rank": 4,
+    "name": "公孙胜",
+    "nickname": "入云龙",
+    "aliases": [
+      "一清道人"
+    ],
+    "star": "天闲星",
+    "star_group": "天罡星",
+    "original_identity": "道士",
+    "pre_liangshan_faction": "晁盖集团/道门",
+    "liangshan_role": "掌管机密军师",
+    "summary": "精通法术，多次以道术破敌，后退隐修道",
+    "tags": [
+      "军师",
+      "天罡核心"
+    ]
+  },
+  {
+    "id": "h005",
+    "rank": 5,
+    "name": "关胜",
+    "nickname": "大刀",
+    "aliases": [],
+    "star": "天勇星",
+    "star_group": "天罡星",
+    "original_identity": "蒲东巡检、将门之后",
+    "pre_liangshan_faction": "官军降将",
+    "liangshan_role": "马军五虎将左军大将",
+    "summary": "关羽后人形象，统领马军重将",
+    "tags": [
+      "天罡核心",
+      "官军降将",
+      "马军"
+    ]
+  },
+  {
+    "id": "h006",
+    "rank": 6,
+    "name": "林冲",
+    "nickname": "豹子头",
+    "aliases": [
+      "小张飞"
+    ],
+    "star": "天雄星",
+    "star_group": "天罡星",
+    "original_identity": "八十万禁军教头",
+    "pre_liangshan_faction": "东京禁军/早期梁山",
+    "liangshan_role": "马军五虎将右军大将",
+    "summary": "被高俅陷害，上梁山后火并王伦，推动梁山易主",
+    "tags": [
+      "天罡核心",
+      "早期梁山",
+      "马军"
+    ]
+  },
+  {
+    "id": "h007",
+    "rank": 7,
+    "name": "秦明",
+    "nickname": "霹雳火",
+    "aliases": [],
+    "star": "天猛星",
+    "star_group": "天罡星",
+    "original_identity": "青州指挥司统制",
+    "pre_liangshan_faction": "青州官军",
+    "liangshan_role": "马军五虎将先锋大将",
+    "summary": "性烈如火，被宋江计策逼降，娶花荣之妹",
+    "tags": [
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h008",
+    "rank": 8,
+    "name": "呼延灼",
+    "nickname": "双鞭",
+    "aliases": [],
+    "star": "天威星",
+    "star_group": "天罡星",
+    "original_identity": "汝宁郡都统制",
+    "pre_liangshan_faction": "官军降将",
+    "liangshan_role": "马军五虎将合后大将",
+    "summary": "将门之后，曾奉命征梁山，后归顺",
+    "tags": [
+      "天罡核心",
+      "官军降将",
+      "马军"
+    ]
+  },
+  {
+    "id": "h009",
+    "rank": 9,
+    "name": "花荣",
+    "nickname": "小李广",
+    "aliases": [
+      "神箭将军"
+    ],
+    "star": "天英星",
+    "star_group": "天罡星",
+    "original_identity": "清风寨武知寨",
+    "pre_liangshan_faction": "清风寨/宋江派系",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "宋江心腹，箭术高超，与秦明为姻亲",
+    "tags": [
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h010",
+    "rank": 10,
+    "name": "柴进",
+    "nickname": "小旋风",
+    "aliases": [
+      "柴大官人"
+    ],
+    "star": "天贵星",
+    "star_group": "天罡星",
+    "original_identity": "后周皇族后裔、沧州大地主",
+    "pre_liangshan_faction": "柴进庄/江湖资助者",
+    "liangshan_role": "掌管钱粮头领",
+    "summary": "广结豪杰，多次庇护林冲、武松、宋江等",
+    "tags": [
+      "天罡核心",
+      "钱粮"
+    ]
+  },
+  {
+    "id": "h011",
+    "rank": 11,
+    "name": "李应",
+    "nickname": "扑天雕",
+    "aliases": [],
+    "star": "天富星",
+    "star_group": "天罡星",
+    "original_identity": "独龙冈李家庄庄主",
+    "pre_liangshan_faction": "独龙冈/李家庄",
+    "liangshan_role": "掌管钱粮头领",
+    "summary": "地方豪强，祝家庄战事后入伙",
+    "tags": [
+      "天罡核心",
+      "独龙冈",
+      "钱粮"
+    ]
+  },
+  {
+    "id": "h012",
+    "rank": 12,
+    "name": "朱仝",
+    "nickname": "美髯公",
+    "aliases": [],
+    "star": "天满星",
+    "star_group": "天罡星",
+    "original_identity": "郓城县马兵都头",
+    "pre_liangshan_faction": "郓城官府/宋江旧识",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "义气深重，曾释放宋江、雷横",
+    "tags": [
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h013",
+    "rank": 13,
+    "name": "鲁智深",
+    "nickname": "花和尚",
+    "aliases": [
+      "鲁达",
+      "鲁提辖"
+    ],
+    "star": "天孤星",
+    "star_group": "天罡星",
+    "original_identity": "渭州经略府提辖、后为僧",
+    "pre_liangshan_faction": "二龙山/少华山交游",
+    "liangshan_role": "步军头领",
+    "summary": "拳打镇关西，救林冲，豪侠仗义",
+    "tags": [
+      "二龙山",
+      "天罡核心",
+      "少华山",
+      "步军"
+    ]
+  },
+  {
+    "id": "h014",
+    "rank": 14,
+    "name": "武松",
+    "nickname": "行者",
+    "aliases": [
+      "武二郎",
+      "打虎英雄"
+    ],
+    "star": "天伤星",
+    "star_group": "天罡星",
+    "original_identity": "阳谷县步兵都头",
+    "pre_liangshan_faction": "二龙山/柴进庄/孟州",
+    "liangshan_role": "步军头领",
+    "summary": "景阳冈打虎、斗杀西门庆，后随二龙山入伙",
+    "tags": [
+      "二龙山",
+      "天罡核心",
+      "步军"
+    ]
+  },
+  {
+    "id": "h015",
+    "rank": 15,
+    "name": "董平",
+    "nickname": "双枪将",
+    "aliases": [],
+    "star": "天立星",
+    "star_group": "天罡星",
+    "original_identity": "东平府兵马都监",
+    "pre_liangshan_faction": "东平府官军",
+    "liangshan_role": "马军五虎将虎军大将",
+    "summary": "攻东平府时归顺，枪法出众",
+    "tags": [
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h016",
+    "rank": 16,
+    "name": "张清",
+    "nickname": "没羽箭",
+    "aliases": [],
+    "star": "天捷星",
+    "star_group": "天罡星",
+    "original_identity": "东昌府兵马都监",
+    "pre_liangshan_faction": "东昌府官军",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "善用飞石，东昌府战后归顺",
+    "tags": [
+      "东昌府",
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h017",
+    "rank": 17,
+    "name": "杨志",
+    "nickname": "青面兽",
+    "aliases": [],
+    "star": "天暗星",
+    "star_group": "天罡星",
+    "original_identity": "殿司制使、杨家将后人",
+    "pre_liangshan_faction": "二龙山/大名府押运线",
+    "liangshan_role": "步军/马军头领",
+    "summary": "押送生辰纲失败，后聚义二龙山",
+    "tags": [
+      "二龙山",
+      "大名府",
+      "天罡核心",
+      "步军",
+      "马军"
+    ]
+  },
+  {
+    "id": "h018",
+    "rank": 18,
+    "name": "徐宁",
+    "nickname": "金枪手",
+    "aliases": [],
+    "star": "天祐星",
+    "star_group": "天罡星",
+    "original_identity": "禁军金枪班教头",
+    "pre_liangshan_faction": "东京禁军",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "钩镰枪破连环马的关键人物",
+    "tags": [
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h019",
+    "rank": 19,
+    "name": "索超",
+    "nickname": "急先锋",
+    "aliases": [],
+    "star": "天空星",
+    "star_group": "天罡星",
+    "original_identity": "大名府留守司正牌军",
+    "pre_liangshan_faction": "大名府官军",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "性急好战，与杨志比武相识",
+    "tags": [
+      "大名府",
+      "天罡核心",
+      "马军"
+    ]
+  },
+  {
+    "id": "h020",
+    "rank": 20,
+    "name": "戴宗",
+    "nickname": "神行太保",
+    "aliases": [],
+    "star": "天速星",
+    "star_group": "天罡星",
+    "original_identity": "江州两院押牢节级",
+    "pre_liangshan_faction": "江州牢城/吴用旧识",
+    "liangshan_role": "总探声息头领",
+    "summary": "日行神速，负责情报传递；吴用书信引见宋江",
+    "tags": [
+      "天罡核心",
+      "情报",
+      "江州"
+    ]
+  },
+  {
+    "id": "h021",
+    "rank": 21,
+    "name": "刘唐",
+    "nickname": "赤发鬼",
+    "aliases": [],
+    "star": "天异星",
+    "star_group": "天罡星",
+    "original_identity": "江湖豪客",
+    "pre_liangshan_faction": "晁盖集团/生辰纲事件",
+    "liangshan_role": "步军头领",
+    "summary": "最早传递生辰纲消息，参与七星聚义",
+    "tags": [
+      "天罡核心",
+      "步军"
+    ]
+  },
+  {
+    "id": "h022",
+    "rank": 22,
+    "name": "李逵",
+    "nickname": "黑旋风",
+    "aliases": [
+      "铁牛"
+    ],
+    "star": "天杀星",
+    "star_group": "天罡星",
+    "original_identity": "江州牢城小牢子",
+    "pre_liangshan_faction": "江州/戴宗下属",
+    "liangshan_role": "步军头领",
+    "summary": "粗豪鲁莽、忠于宋江，是江州劫法场核心战力",
+    "tags": [
+      "天罡核心",
+      "步军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h023",
+    "rank": 23,
+    "name": "史进",
+    "nickname": "九纹龙",
+    "aliases": [],
+    "star": "天微星",
+    "star_group": "天罡星",
+    "original_identity": "史家庄少庄主",
+    "pre_liangshan_faction": "少华山/史家庄",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "全书较早登场好汉，与鲁智深、少华山群雄关系密切",
+    "tags": [
+      "天罡核心",
+      "少华山",
+      "马军"
+    ]
+  },
+  {
+    "id": "h024",
+    "rank": 24,
+    "name": "穆弘",
+    "nickname": "没遮拦",
+    "aliases": [],
+    "star": "天究星",
+    "star_group": "天罡星",
+    "original_identity": "揭阳镇豪强",
+    "pre_liangshan_faction": "揭阳镇/江州水路",
+    "liangshan_role": "马军八虎骑兼先锋使",
+    "summary": "与穆春为兄弟，江州救宋江后入伙",
+    "tags": [
+      "天罡核心",
+      "揭阳",
+      "江州",
+      "马军"
+    ]
+  },
+  {
+    "id": "h025",
+    "rank": 25,
+    "name": "雷横",
+    "nickname": "插翅虎",
+    "aliases": [],
+    "star": "天退星",
+    "star_group": "天罡星",
+    "original_identity": "郓城县步兵都头",
+    "pre_liangshan_faction": "郓城官府/宋江旧识",
+    "liangshan_role": "步军头领",
+    "summary": "与朱仝同僚，因母亲受辱杀人入伙",
+    "tags": [
+      "天罡核心",
+      "步军"
+    ]
+  },
+  {
+    "id": "h026",
+    "rank": 26,
+    "name": "李俊",
+    "nickname": "混江龙",
+    "aliases": [],
+    "star": "天寿星",
+    "star_group": "天罡星",
+    "original_identity": "揭阳岭水路豪杰、撑船梢公",
+    "pre_liangshan_faction": "揭阳岭/江州水军",
+    "liangshan_role": "水军头领",
+    "summary": "水军核心，结局远走海外",
+    "tags": [
+      "天罡核心",
+      "揭阳",
+      "水军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h027",
+    "rank": 27,
+    "name": "阮小二",
+    "nickname": "立地太岁",
+    "aliases": [],
+    "star": "天剑星",
+    "star_group": "天罡星",
+    "original_identity": "石碣村渔民",
+    "pre_liangshan_faction": "石碣村/晁盖集团",
+    "liangshan_role": "水军头领",
+    "summary": "阮氏三雄长兄，参与智取生辰纲",
+    "tags": [
+      "天罡核心",
+      "水军",
+      "石碣村"
+    ]
+  },
+  {
+    "id": "h028",
+    "rank": 28,
+    "name": "张横",
+    "nickname": "船火儿",
+    "aliases": [],
+    "star": "天平星",
+    "star_group": "天罡星",
+    "original_identity": "江州水路艄公/江贼",
+    "pre_liangshan_faction": "江州水军",
+    "liangshan_role": "水军头领",
+    "summary": "张顺之兄，江州水路势力代表",
+    "tags": [
+      "天罡核心",
+      "水军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h029",
+    "rank": 29,
+    "name": "阮小五",
+    "nickname": "短命二郎",
+    "aliases": [],
+    "star": "天罪星",
+    "star_group": "天罡星",
+    "original_identity": "石碣村渔民",
+    "pre_liangshan_faction": "石碣村/晁盖集团",
+    "liangshan_role": "水军头领",
+    "summary": "阮氏三雄之一，参与智取生辰纲",
+    "tags": [
+      "天罡核心",
+      "水军",
+      "石碣村"
+    ]
+  },
+  {
+    "id": "h030",
+    "rank": 30,
+    "name": "张顺",
+    "nickname": "浪里白条",
+    "aliases": [],
+    "star": "天损星",
+    "star_group": "天罡星",
+    "original_identity": "江州水手",
+    "pre_liangshan_faction": "江州水军",
+    "liangshan_role": "水军头领",
+    "summary": "水性极佳，张横之弟，救宋江后入伙",
+    "tags": [
+      "天罡核心",
+      "水军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h031",
+    "rank": 31,
+    "name": "阮小七",
+    "nickname": "活阎罗",
+    "aliases": [],
+    "star": "天败星",
+    "star_group": "天罡星",
+    "original_identity": "石碣村渔民",
+    "pre_liangshan_faction": "石碣村/晁盖集团",
+    "liangshan_role": "水军头领",
+    "summary": "阮氏三雄幼弟，性格桀骜",
+    "tags": [
+      "天罡核心",
+      "水军",
+      "石碣村"
+    ]
+  },
+  {
+    "id": "h032",
+    "rank": 32,
+    "name": "杨雄",
+    "nickname": "病关索",
+    "aliases": [],
+    "star": "天牢星",
+    "star_group": "天罡星",
+    "original_identity": "蓟州牢头兼刽子手",
+    "pre_liangshan_faction": "蓟州/祝家庄线索",
+    "liangshan_role": "步军头领",
+    "summary": "与石秀结义，因时迁引出祝家庄战事",
+    "tags": [
+      "天罡核心",
+      "步军"
+    ]
+  },
+  {
+    "id": "h033",
+    "rank": 33,
+    "name": "石秀",
+    "nickname": "拼命三郎",
+    "aliases": [],
+    "star": "天慧星",
+    "star_group": "天罡星",
+    "original_identity": "柴贩",
+    "pre_liangshan_faction": "蓟州/祝家庄线索",
+    "liangshan_role": "步军头领",
+    "summary": "与杨雄结义，胆大心细，探祝家庄有功",
+    "tags": [
+      "天罡核心",
+      "步军"
+    ]
+  },
+  {
+    "id": "h034",
+    "rank": 34,
+    "name": "解珍",
+    "nickname": "两头蛇",
+    "aliases": [],
+    "star": "天暴星",
+    "star_group": "天罡星",
+    "original_identity": "登州猎户",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "步军头领",
+    "summary": "解宝之兄，顾大嫂表弟",
+    "tags": [
+      "天罡核心",
+      "步军",
+      "登州"
+    ]
+  },
+  {
+    "id": "h035",
+    "rank": 35,
+    "name": "解宝",
+    "nickname": "双尾蝎",
+    "aliases": [],
+    "star": "天哭星",
+    "star_group": "天罡星",
+    "original_identity": "登州猎户",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "步军头领",
+    "summary": "解珍之弟，因猎虎纠纷入狱后被救",
+    "tags": [
+      "天罡核心",
+      "步军",
+      "登州"
+    ]
+  },
+  {
+    "id": "h036",
+    "rank": 36,
+    "name": "燕青",
+    "nickname": "浪子",
+    "aliases": [
+      "燕小乙"
+    ],
+    "star": "天巧星",
+    "star_group": "天罡星",
+    "original_identity": "卢俊义家仆",
+    "pre_liangshan_faction": "卢府/大名府",
+    "liangshan_role": "步军头领",
+    "summary": "忠于卢俊义，多才多艺，善相扑与交际",
+    "tags": [
+      "大名府",
+      "天罡核心",
+      "步军"
+    ]
+  },
+  {
+    "id": "h037",
+    "rank": 37,
+    "name": "朱武",
+    "nickname": "神机军师",
+    "aliases": [],
+    "star": "地魁星",
+    "star_group": "地煞星",
+    "original_identity": "少华山头领",
+    "pre_liangshan_faction": "少华山",
+    "liangshan_role": "副军师",
+    "summary": "少华山军师，后随史进入梁山",
+    "tags": [
+      "军师",
+      "少华山"
+    ]
+  },
+  {
+    "id": "h038",
+    "rank": 38,
+    "name": "黄信",
+    "nickname": "镇三山",
+    "aliases": [],
+    "star": "地煞星",
+    "star_group": "地煞星",
+    "original_identity": "青州兵马都管",
+    "pre_liangshan_faction": "青州官军",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "秦明下属，清风山事件中归顺",
+    "tags": [
+      "清风山"
+    ]
+  },
+  {
+    "id": "h039",
+    "rank": 39,
+    "name": "孙立",
+    "nickname": "病尉迟",
+    "aliases": [],
+    "star": "地勇星",
+    "star_group": "地煞星",
+    "original_identity": "登州兵马提辖",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "登州集团关键人物，卧底祝家庄",
+    "tags": [
+      "登州"
+    ]
+  },
+  {
+    "id": "h040",
+    "rank": 40,
+    "name": "宣赞",
+    "nickname": "丑郡马",
+    "aliases": [],
+    "star": "地杰星",
+    "star_group": "地煞星",
+    "original_identity": "郡马、保义使",
+    "pre_liangshan_faction": "官军降将/关胜副将",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "与关胜、郝思文同阵营归顺",
+    "tags": [
+      "官军降将"
+    ]
+  },
+  {
+    "id": "h041",
+    "rank": 41,
+    "name": "郝思文",
+    "nickname": "井木犴",
+    "aliases": [],
+    "star": "地雄星",
+    "star_group": "地煞星",
+    "original_identity": "蒲东巡检",
+    "pre_liangshan_faction": "官军降将/关胜副将",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "关胜好友兼副将",
+    "tags": [
+      "官军降将"
+    ]
+  },
+  {
+    "id": "h042",
+    "rank": 42,
+    "name": "韩滔",
+    "nickname": "百胜将",
+    "aliases": [],
+    "star": "地威星",
+    "star_group": "地煞星",
+    "original_identity": "陈州团练使",
+    "pre_liangshan_faction": "官军降将/呼延灼部",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "呼延灼副将之一",
+    "tags": [
+      "官军降将"
+    ]
+  },
+  {
+    "id": "h043",
+    "rank": 43,
+    "name": "彭玘",
+    "nickname": "天目将",
+    "aliases": [],
+    "star": "地英星",
+    "star_group": "地煞星",
+    "original_identity": "颍州团练使",
+    "pre_liangshan_faction": "官军降将/呼延灼部",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "呼延灼副将之一",
+    "tags": [
+      "官军降将"
+    ]
+  },
+  {
+    "id": "h044",
+    "rank": 44,
+    "name": "单廷珪",
+    "nickname": "圣水将",
+    "aliases": [],
+    "star": "地奇星",
+    "star_group": "地煞星",
+    "original_identity": "凌州兵马团练使",
+    "pre_liangshan_faction": "凌州官军",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "与魏定国同守凌州",
+    "tags": []
+  },
+  {
+    "id": "h045",
+    "rank": 45,
+    "name": "魏定国",
+    "nickname": "神火将",
+    "aliases": [],
+    "star": "地猛星",
+    "star_group": "地煞星",
+    "original_identity": "凌州兵马团练使",
+    "pre_liangshan_faction": "凌州官军",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "与单廷珪同守凌州",
+    "tags": []
+  },
+  {
+    "id": "h046",
+    "rank": 46,
+    "name": "萧让",
+    "nickname": "圣手书生",
+    "aliases": [],
+    "star": "地文星",
+    "star_group": "地煞星",
+    "original_identity": "书生、善书法",
+    "pre_liangshan_faction": "江州文书线/梁山文职",
+    "liangshan_role": "文书作成",
+    "summary": "伪造文书救宋江时被请上梁山",
+    "tags": [
+      "江州"
+    ]
+  },
+  {
+    "id": "h047",
+    "rank": 47,
+    "name": "裴宣",
+    "nickname": "铁面孔目",
+    "aliases": [],
+    "star": "地正星",
+    "star_group": "地煞星",
+    "original_identity": "孔目、饮马川首领",
+    "pre_liangshan_faction": "饮马川",
+    "liangshan_role": "掌管赏罚",
+    "summary": "以公正严明著称",
+    "tags": [
+      "饮马川"
+    ]
+  },
+  {
+    "id": "h048",
+    "rank": 48,
+    "name": "欧鹏",
+    "nickname": "摩云金翅",
+    "aliases": [],
+    "star": "地阔星",
+    "star_group": "地煞星",
+    "original_identity": "黄门山头领",
+    "pre_liangshan_faction": "黄门山",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "黄门山四杰之一",
+    "tags": [
+      "黄门山"
+    ]
+  },
+  {
+    "id": "h049",
+    "rank": 49,
+    "name": "邓飞",
+    "nickname": "火眼狻猊",
+    "aliases": [],
+    "star": "地阖星",
+    "star_group": "地煞星",
+    "original_identity": "饮马川头领",
+    "pre_liangshan_faction": "饮马川",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "饮马川集团人物",
+    "tags": [
+      "饮马川"
+    ]
+  },
+  {
+    "id": "h050",
+    "rank": 50,
+    "name": "燕顺",
+    "nickname": "锦毛虎",
+    "aliases": [],
+    "star": "地强星",
+    "star_group": "地煞星",
+    "original_identity": "清风山头领",
+    "pre_liangshan_faction": "清风山",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "清风山首领，因宋江牵引入伙",
+    "tags": [
+      "清风山"
+    ]
+  },
+  {
+    "id": "h051",
+    "rank": 51,
+    "name": "杨林",
+    "nickname": "锦豹子",
+    "aliases": [],
+    "star": "地暗星",
+    "star_group": "地煞星",
+    "original_identity": "江湖好汉",
+    "pre_liangshan_faction": "饮马川/梁山引荐者",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "常作引荐与联络人物",
+    "tags": [
+      "饮马川"
+    ]
+  },
+  {
+    "id": "h052",
+    "rank": 52,
+    "name": "凌振",
+    "nickname": "轰天雷",
+    "aliases": [],
+    "star": "地轴星",
+    "star_group": "地煞星",
+    "original_identity": "东京火炮专家",
+    "pre_liangshan_faction": "官军炮手",
+    "liangshan_role": "炮火制造头领",
+    "summary": "被梁山擒获后成为火炮专家",
+    "tags": []
+  },
+  {
+    "id": "h053",
+    "rank": 53,
+    "name": "蒋敬",
+    "nickname": "神算子",
+    "aliases": [],
+    "star": "地会星",
+    "star_group": "地煞星",
+    "original_identity": "黄门山头领、精算账目",
+    "pre_liangshan_faction": "黄门山",
+    "liangshan_role": "钱粮会计",
+    "summary": "负责钱粮账目",
+    "tags": [
+      "钱粮",
+      "黄门山"
+    ]
+  },
+  {
+    "id": "h054",
+    "rank": 54,
+    "name": "吕方",
+    "nickname": "小温侯",
+    "aliases": [],
+    "star": "地佐星",
+    "star_group": "地煞星",
+    "original_identity": "对影山头领",
+    "pre_liangshan_faction": "对影山",
+    "liangshan_role": "中军守护骑将",
+    "summary": "与郭盛因争斗相识，后同入梁山",
+    "tags": []
+  },
+  {
+    "id": "h055",
+    "rank": 55,
+    "name": "郭盛",
+    "nickname": "赛仁贵",
+    "aliases": [],
+    "star": "地佑星",
+    "star_group": "地煞星",
+    "original_identity": "对影山头领",
+    "pre_liangshan_faction": "对影山",
+    "liangshan_role": "中军守护骑将",
+    "summary": "与吕方并称中军护卫",
+    "tags": []
+  },
+  {
+    "id": "h056",
+    "rank": 56,
+    "name": "安道全",
+    "nickname": "神医",
+    "aliases": [],
+    "star": "地灵星",
+    "star_group": "地煞星",
+    "original_identity": "建康府名医",
+    "pre_liangshan_faction": "建康府/医疗线",
+    "liangshan_role": "内外科医生",
+    "summary": "为救宋江背疮被请上梁山",
+    "tags": []
+  },
+  {
+    "id": "h057",
+    "rank": 57,
+    "name": "皇甫端",
+    "nickname": "紫髯伯",
+    "aliases": [],
+    "star": "地兽星",
+    "star_group": "地煞星",
+    "original_identity": "兽医",
+    "pre_liangshan_faction": "东昌府/张清引荐",
+    "liangshan_role": "马匹兽医师",
+    "summary": "张清引荐入伙，管理马匹医疗",
+    "tags": [
+      "东昌府",
+      "医疗"
+    ]
+  },
+  {
+    "id": "h058",
+    "rank": 58,
+    "name": "王英",
+    "nickname": "矮脚虎",
+    "aliases": [],
+    "star": "地微星",
+    "star_group": "地煞星",
+    "original_identity": "清风山头领",
+    "pre_liangshan_faction": "清风山",
+    "liangshan_role": "三军内务检查",
+    "summary": "清风山人物，后与扈三娘成婚",
+    "tags": [
+      "清风山"
+    ]
+  },
+  {
+    "id": "h059",
+    "rank": 59,
+    "name": "扈三娘",
+    "nickname": "一丈青",
+    "aliases": [],
+    "star": "地慧星",
+    "star_group": "地煞星",
+    "original_identity": "独龙冈扈家庄女将",
+    "pre_liangshan_faction": "独龙冈/祝家庄战事",
+    "liangshan_role": "女将/内务检查",
+    "summary": "梁山三女将之一，嫁王英",
+    "tags": [
+      "独龙冈"
+    ]
+  },
+  {
+    "id": "h060",
+    "rank": 60,
+    "name": "鲍旭",
+    "nickname": "丧门神",
+    "aliases": [],
+    "star": "地暴星",
+    "star_group": "地煞星",
+    "original_identity": "枯树山头领",
+    "pre_liangshan_faction": "枯树山/李逵线",
+    "liangshan_role": "步军将校",
+    "summary": "性情凶悍，与李逵、焦挺关系密切",
+    "tags": [
+      "步军"
+    ]
+  },
+  {
+    "id": "h061",
+    "rank": 61,
+    "name": "樊瑞",
+    "nickname": "混世魔王",
+    "aliases": [],
+    "star": "地然星",
+    "star_group": "地煞星",
+    "original_identity": "芒砀山首领、会法术",
+    "pre_liangshan_faction": "芒砀山",
+    "liangshan_role": "步军将校",
+    "summary": "与项充、李衮同寨，后随公孙胜学道",
+    "tags": [
+      "步军",
+      "芒砀山"
+    ]
+  },
+  {
+    "id": "h062",
+    "rank": 62,
+    "name": "孔明",
+    "nickname": "毛头星",
+    "aliases": [],
+    "star": "地猖星",
+    "star_group": "地煞星",
+    "original_identity": "白虎山头领",
+    "pre_liangshan_faction": "白虎山/宋江徒弟",
+    "liangshan_role": "中军守护步将",
+    "summary": "孔亮之兄，曾拜宋江为师",
+    "tags": []
+  },
+  {
+    "id": "h063",
+    "rank": 63,
+    "name": "孔亮",
+    "nickname": "独火星",
+    "aliases": [],
+    "star": "地狂星",
+    "star_group": "地煞星",
+    "original_identity": "白虎山头领",
+    "pre_liangshan_faction": "白虎山/宋江徒弟",
+    "liangshan_role": "中军守护步将",
+    "summary": "孔明之弟，曾拜宋江为师",
+    "tags": []
+  },
+  {
+    "id": "h064",
+    "rank": 64,
+    "name": "项充",
+    "nickname": "八臂哪吒",
+    "aliases": [],
+    "star": "地飞星",
+    "star_group": "地煞星",
+    "original_identity": "芒砀山头领",
+    "pre_liangshan_faction": "芒砀山",
+    "liangshan_role": "步军将校",
+    "summary": "樊瑞副手，善飞刀和团牌",
+    "tags": [
+      "步军",
+      "芒砀山"
+    ]
+  },
+  {
+    "id": "h065",
+    "rank": 65,
+    "name": "李衮",
+    "nickname": "飞天大圣",
+    "aliases": [],
+    "star": "地走星",
+    "star_group": "地煞星",
+    "original_identity": "芒砀山头领",
+    "pre_liangshan_faction": "芒砀山",
+    "liangshan_role": "步军将校",
+    "summary": "樊瑞副手，善标枪和团牌",
+    "tags": [
+      "步军",
+      "芒砀山"
+    ]
+  },
+  {
+    "id": "h066",
+    "rank": 66,
+    "name": "金大坚",
+    "nickname": "玉臂匠",
+    "aliases": [],
+    "star": "地巧星",
+    "star_group": "地煞星",
+    "original_identity": "印刻匠",
+    "pre_liangshan_faction": "江州文书线/梁山文职",
+    "liangshan_role": "兵符印信制作",
+    "summary": "伪造印信救宋江时被请上梁山",
+    "tags": [
+      "江州"
+    ]
+  },
+  {
+    "id": "h067",
+    "rank": 67,
+    "name": "马麟",
+    "nickname": "铁笛仙",
+    "aliases": [],
+    "star": "地明星",
+    "star_group": "地煞星",
+    "original_identity": "黄门山头领",
+    "pre_liangshan_faction": "黄门山",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "黄门山四杰之一",
+    "tags": [
+      "黄门山"
+    ]
+  },
+  {
+    "id": "h068",
+    "rank": 68,
+    "name": "童威",
+    "nickname": "出洞蛟",
+    "aliases": [],
+    "star": "地进星",
+    "star_group": "地煞星",
+    "original_identity": "盐贩/水路好汉",
+    "pre_liangshan_faction": "江州水军/李俊部",
+    "liangshan_role": "水军头领",
+    "summary": "童猛之兄，追随李俊",
+    "tags": [
+      "水军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h069",
+    "rank": 69,
+    "name": "童猛",
+    "nickname": "翻江蜃",
+    "aliases": [],
+    "star": "地退星",
+    "star_group": "地煞星",
+    "original_identity": "盐贩/水路好汉",
+    "pre_liangshan_faction": "江州水军/李俊部",
+    "liangshan_role": "水军头领",
+    "summary": "童威之弟，追随李俊",
+    "tags": [
+      "水军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h070",
+    "rank": 70,
+    "name": "孟康",
+    "nickname": "玉幡竿",
+    "aliases": [],
+    "star": "地满星",
+    "star_group": "地煞星",
+    "original_identity": "造船匠、饮马川头领",
+    "pre_liangshan_faction": "饮马川",
+    "liangshan_role": "造船监督",
+    "summary": "负责船只建造",
+    "tags": [
+      "饮马川"
+    ]
+  },
+  {
+    "id": "h071",
+    "rank": 71,
+    "name": "侯健",
+    "nickname": "通臂猿",
+    "aliases": [],
+    "star": "地遂星",
+    "star_group": "地煞星",
+    "original_identity": "裁缝",
+    "pre_liangshan_faction": "江州文书线/梁山文职",
+    "liangshan_role": "旗帜衣服制作",
+    "summary": "负责旗帜衣服",
+    "tags": [
+      "江州"
+    ]
+  },
+  {
+    "id": "h072",
+    "rank": 72,
+    "name": "陈达",
+    "nickname": "跳涧虎",
+    "aliases": [],
+    "star": "地周星",
+    "star_group": "地煞星",
+    "original_identity": "少华山头领",
+    "pre_liangshan_faction": "少华山",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "朱武、杨春同寨",
+    "tags": [
+      "少华山"
+    ]
+  },
+  {
+    "id": "h073",
+    "rank": 73,
+    "name": "杨春",
+    "nickname": "白花蛇",
+    "aliases": [],
+    "star": "地隐星",
+    "star_group": "地煞星",
+    "original_identity": "少华山头领",
+    "pre_liangshan_faction": "少华山",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "朱武、陈达同寨",
+    "tags": [
+      "少华山"
+    ]
+  },
+  {
+    "id": "h074",
+    "rank": 74,
+    "name": "郑天寿",
+    "nickname": "白面郎君",
+    "aliases": [],
+    "star": "地异星",
+    "star_group": "地煞星",
+    "original_identity": "清风山头领",
+    "pre_liangshan_faction": "清风山",
+    "liangshan_role": "步军将校",
+    "summary": "燕顺、王英同寨",
+    "tags": [
+      "步军",
+      "清风山"
+    ]
+  },
+  {
+    "id": "h075",
+    "rank": 75,
+    "name": "陶宗旺",
+    "nickname": "九尾龟",
+    "aliases": [],
+    "star": "地理星",
+    "star_group": "地煞星",
+    "original_identity": "黄门山头领",
+    "pre_liangshan_faction": "黄门山",
+    "liangshan_role": "城砦筑造监督",
+    "summary": "负责筑城工程",
+    "tags": [
+      "黄门山"
+    ]
+  },
+  {
+    "id": "h076",
+    "rank": 76,
+    "name": "宋清",
+    "nickname": "铁扇子",
+    "aliases": [],
+    "star": "地俊星",
+    "star_group": "地煞星",
+    "original_identity": "农民",
+    "pre_liangshan_faction": "郓城/宋江家族",
+    "liangshan_role": "宴会筹备",
+    "summary": "宋江之弟",
+    "tags": []
+  },
+  {
+    "id": "h077",
+    "rank": 77,
+    "name": "乐和",
+    "nickname": "铁叫子",
+    "aliases": [],
+    "star": "地乐星",
+    "star_group": "地煞星",
+    "original_identity": "登州牢差、歌者",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "机密传达",
+    "summary": "孙立妻弟，通音律，参与登州劫狱",
+    "tags": [
+      "登州"
+    ]
+  },
+  {
+    "id": "h078",
+    "rank": 78,
+    "name": "龚旺",
+    "nickname": "花项虎",
+    "aliases": [],
+    "star": "地捷星",
+    "star_group": "地煞星",
+    "original_identity": "东昌府副将",
+    "pre_liangshan_faction": "东昌府/张清部",
+    "liangshan_role": "步军将校",
+    "summary": "张清副将",
+    "tags": [
+      "东昌府",
+      "步军"
+    ]
+  },
+  {
+    "id": "h079",
+    "rank": 79,
+    "name": "丁得孙",
+    "nickname": "中箭虎",
+    "aliases": [],
+    "star": "地速星",
+    "star_group": "地煞星",
+    "original_identity": "东昌府副将",
+    "pre_liangshan_faction": "东昌府/张清部",
+    "liangshan_role": "步军将校",
+    "summary": "张清副将",
+    "tags": [
+      "东昌府",
+      "步军"
+    ]
+  },
+  {
+    "id": "h080",
+    "rank": 80,
+    "name": "穆春",
+    "nickname": "小遮拦",
+    "aliases": [],
+    "star": "地镇星",
+    "star_group": "地煞星",
+    "original_identity": "揭阳镇豪强",
+    "pre_liangshan_faction": "揭阳镇/江州水路",
+    "liangshan_role": "步军将校",
+    "summary": "穆弘之弟",
+    "tags": [
+      "揭阳",
+      "步军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h081",
+    "rank": 81,
+    "name": "曹正",
+    "nickname": "操刀鬼",
+    "aliases": [],
+    "star": "地羁星",
+    "star_group": "地煞星",
+    "original_identity": "开封屠户、酒店主人",
+    "pre_liangshan_faction": "二龙山引荐者",
+    "liangshan_role": "屠宰职司",
+    "summary": "林冲徒弟，帮助鲁智深、杨志夺二龙山",
+    "tags": [
+      "二龙山"
+    ]
+  },
+  {
+    "id": "h082",
+    "rank": 82,
+    "name": "宋万",
+    "nickname": "云里金刚",
+    "aliases": [],
+    "star": "地魔星",
+    "star_group": "地煞星",
+    "original_identity": "早期梁山头领",
+    "pre_liangshan_faction": "早期梁山",
+    "liangshan_role": "步军将校",
+    "summary": "王伦时期旧头领",
+    "tags": [
+      "早期梁山",
+      "步军"
+    ]
+  },
+  {
+    "id": "h083",
+    "rank": 83,
+    "name": "杜迁",
+    "nickname": "摸着天",
+    "aliases": [],
+    "star": "地妖星",
+    "star_group": "地煞星",
+    "original_identity": "早期梁山头领",
+    "pre_liangshan_faction": "早期梁山",
+    "liangshan_role": "步军将校",
+    "summary": "王伦时期旧头领",
+    "tags": [
+      "早期梁山",
+      "步军"
+    ]
+  },
+  {
+    "id": "h084",
+    "rank": 84,
+    "name": "薛永",
+    "nickname": "病大虫",
+    "aliases": [],
+    "star": "地幽星",
+    "star_group": "地煞星",
+    "original_identity": "卖药使枪棒者",
+    "pre_liangshan_faction": "江州/揭阳镇线",
+    "liangshan_role": "步军将校",
+    "summary": "在揭阳镇与宋江相遇",
+    "tags": [
+      "揭阳",
+      "步军",
+      "江州"
+    ]
+  },
+  {
+    "id": "h085",
+    "rank": 85,
+    "name": "施恩",
+    "nickname": "金眼彪",
+    "aliases": [],
+    "star": "地伏星",
+    "star_group": "地煞星",
+    "original_identity": "孟州牢城管营之子",
+    "pre_liangshan_faction": "孟州/二龙山",
+    "liangshan_role": "步军将校",
+    "summary": "受武松帮助夺回快活林",
+    "tags": [
+      "二龙山",
+      "步军"
+    ]
+  },
+  {
+    "id": "h086",
+    "rank": 86,
+    "name": "李忠",
+    "nickname": "打虎将",
+    "aliases": [],
+    "star": "地僻星",
+    "star_group": "地煞星",
+    "original_identity": "卖艺人、桃花山头领",
+    "pre_liangshan_faction": "桃花山/鲁智深旧识",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "史进启蒙师傅之一，后为桃花山首领",
+    "tags": [
+      "桃花山"
+    ]
+  },
+  {
+    "id": "h087",
+    "rank": 87,
+    "name": "周通",
+    "nickname": "小霸王",
+    "aliases": [],
+    "star": "地空星",
+    "star_group": "地煞星",
+    "original_identity": "桃花山头领",
+    "pre_liangshan_faction": "桃花山",
+    "liangshan_role": "小彪将兼斥候",
+    "summary": "与李忠同寨，曾因强娶事被鲁智深教训",
+    "tags": [
+      "桃花山"
+    ]
+  },
+  {
+    "id": "h088",
+    "rank": 88,
+    "name": "汤隆",
+    "nickname": "金钱豹子",
+    "aliases": [],
+    "star": "地孤星",
+    "star_group": "地煞星",
+    "original_identity": "铁匠",
+    "pre_liangshan_faction": "徐宁引荐线",
+    "liangshan_role": "军器甲胄制造",
+    "summary": "徐宁表弟，引出钩镰枪破连环马",
+    "tags": []
+  },
+  {
+    "id": "h089",
+    "rank": 89,
+    "name": "杜兴",
+    "nickname": "鬼脸儿",
+    "aliases": [],
+    "star": "地全星",
+    "star_group": "地煞星",
+    "original_identity": "李家庄主管",
+    "pre_liangshan_faction": "独龙冈/李家庄",
+    "liangshan_role": "南山酒店",
+    "summary": "李应主管",
+    "tags": [
+      "独龙冈"
+    ]
+  },
+  {
+    "id": "h090",
+    "rank": 90,
+    "name": "邹渊",
+    "nickname": "出林龙",
+    "aliases": [],
+    "star": "地短星",
+    "star_group": "地煞星",
+    "original_identity": "登云山头领",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "步军将校",
+    "summary": "邹润叔父",
+    "tags": [
+      "步军",
+      "登州"
+    ]
+  },
+  {
+    "id": "h091",
+    "rank": 91,
+    "name": "邹润",
+    "nickname": "独角龙",
+    "aliases": [],
+    "star": "地角星",
+    "star_group": "地煞星",
+    "original_identity": "登云山头领",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "步军将校",
+    "summary": "邹渊侄子",
+    "tags": [
+      "步军",
+      "登州"
+    ]
+  },
+  {
+    "id": "h092",
+    "rank": 92,
+    "name": "朱贵",
+    "nickname": "旱地忽律",
+    "aliases": [],
+    "star": "地囚星",
+    "star_group": "地煞星",
+    "original_identity": "梁山酒店耳目",
+    "pre_liangshan_faction": "早期梁山",
+    "liangshan_role": "南山酒店",
+    "summary": "梁山耳目，接引林冲等入山",
+    "tags": [
+      "早期梁山"
+    ]
+  },
+  {
+    "id": "h093",
+    "rank": 93,
+    "name": "朱富",
+    "nickname": "笑面虎",
+    "aliases": [],
+    "star": "地藏星",
+    "star_group": "地煞星",
+    "original_identity": "沂水县酒店主人",
+    "pre_liangshan_faction": "沂水/李逵线",
+    "liangshan_role": "酿造供应",
+    "summary": "朱贵之弟，参与救李逵",
+    "tags": [
+      "沂水"
+    ]
+  },
+  {
+    "id": "h094",
+    "rank": 94,
+    "name": "蔡福",
+    "nickname": "铁臂膊",
+    "aliases": [],
+    "star": "地平星",
+    "star_group": "地煞星",
+    "original_identity": "大名府刽子手",
+    "pre_liangshan_faction": "大名府/卢俊义线",
+    "liangshan_role": "刽子手",
+    "summary": "蔡庆之兄，卢俊义案中被拉拢",
+    "tags": [
+      "大名府"
+    ]
+  },
+  {
+    "id": "h095",
+    "rank": 95,
+    "name": "蔡庆",
+    "nickname": "一枝花",
+    "aliases": [],
+    "star": "地损星",
+    "star_group": "地煞星",
+    "original_identity": "大名府刽子手",
+    "pre_liangshan_faction": "大名府/卢俊义线",
+    "liangshan_role": "刽子手",
+    "summary": "蔡福之弟",
+    "tags": [
+      "大名府"
+    ]
+  },
+  {
+    "id": "h096",
+    "rank": 96,
+    "name": "李立",
+    "nickname": "催命判官",
+    "aliases": [],
+    "star": "地奴星",
+    "star_group": "地煞星",
+    "original_identity": "揭阳岭酒店主人",
+    "pre_liangshan_faction": "揭阳岭/江州水路",
+    "liangshan_role": "北山酒店",
+    "summary": "李俊同伙，揭阳岭开黑店",
+    "tags": [
+      "揭阳",
+      "江州"
+    ]
+  },
+  {
+    "id": "h097",
+    "rank": 97,
+    "name": "李云",
+    "nickname": "青眼虎",
+    "aliases": [],
+    "star": "地察星",
+    "star_group": "地煞星",
+    "original_identity": "沂水县都头",
+    "pre_liangshan_faction": "沂水/朱富线",
+    "liangshan_role": "房屋修造",
+    "summary": "朱富师父，因救李逵入伙",
+    "tags": [
+      "沂水"
+    ]
+  },
+  {
+    "id": "h098",
+    "rank": 98,
+    "name": "焦挺",
+    "nickname": "没面目",
+    "aliases": [],
+    "star": "地恶星",
+    "star_group": "地煞星",
+    "original_identity": "相扑力士",
+    "pre_liangshan_faction": "李逵/鲍旭线",
+    "liangshan_role": "步军将校",
+    "summary": "与李逵相遇，引出鲍旭",
+    "tags": [
+      "步军"
+    ]
+  },
+  {
+    "id": "h099",
+    "rank": 99,
+    "name": "石勇",
+    "nickname": "石将军",
+    "aliases": [],
+    "star": "地丑星",
+    "star_group": "地煞星",
+    "original_identity": "赌博汉、江湖人",
+    "pre_liangshan_faction": "宋江传信线",
+    "liangshan_role": "步军将校",
+    "summary": "曾替宋江家中传信",
+    "tags": [
+      "步军"
+    ]
+  },
+  {
+    "id": "h100",
+    "rank": 100,
+    "name": "孙新",
+    "nickname": "小尉迟",
+    "aliases": [],
+    "star": "地数星",
+    "star_group": "地煞星",
+    "original_identity": "登州酒店主人",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "东山酒店",
+    "summary": "孙立之弟，顾大嫂之夫",
+    "tags": [
+      "登州"
+    ]
+  },
+  {
+    "id": "h101",
+    "rank": 101,
+    "name": "顾大嫂",
+    "nickname": "母大虫",
+    "aliases": [],
+    "star": "地阴星",
+    "star_group": "地煞星",
+    "original_identity": "登州酒店女主人",
+    "pre_liangshan_faction": "登州集团",
+    "liangshan_role": "东山酒店",
+    "summary": "孙新之妻，解珍解宝表姐",
+    "tags": [
+      "登州"
+    ]
+  },
+  {
+    "id": "h102",
+    "rank": 102,
+    "name": "张青",
+    "nickname": "菜园子",
+    "aliases": [],
+    "star": "地刑星",
+    "star_group": "地煞星",
+    "original_identity": "孟州十字坡酒店主人",
+    "pre_liangshan_faction": "二龙山/十字坡",
+    "liangshan_role": "西山酒店",
+    "summary": "孙二娘之夫，与武松相识",
+    "tags": [
+      "二龙山"
+    ]
+  },
+  {
+    "id": "h103",
+    "rank": 103,
+    "name": "孙二娘",
+    "nickname": "母夜叉",
+    "aliases": [],
+    "star": "地壮星",
+    "star_group": "地煞星",
+    "original_identity": "孟州十字坡酒店女主人",
+    "pre_liangshan_faction": "二龙山/十字坡",
+    "liangshan_role": "西山酒店",
+    "summary": "张青之妻，接待武松",
+    "tags": [
+      "二龙山"
+    ]
+  },
+  {
+    "id": "h104",
+    "rank": 104,
+    "name": "王定六",
+    "nickname": "活闪婆",
+    "aliases": [],
+    "star": "地劣星",
+    "star_group": "地煞星",
+    "original_identity": "建康府酒店主人",
+    "pre_liangshan_faction": "张顺/建康府线",
+    "liangshan_role": "北山酒店",
+    "summary": "因张顺荐举入伙",
+    "tags": []
+  },
+  {
+    "id": "h105",
+    "rank": 105,
+    "name": "郁保四",
+    "nickname": "险道神",
+    "aliases": [],
+    "star": "地健星",
+    "star_group": "地煞星",
+    "original_identity": "盗马贼",
+    "pre_liangshan_faction": "曾头市/旗手",
+    "liangshan_role": "帅字旗捧持",
+    "summary": "以身材高大为梁山扛帅旗",
+    "tags": [
+      "曾头市"
+    ]
+  },
+  {
+    "id": "h106",
+    "rank": 106,
+    "name": "白胜",
+    "nickname": "白日鼠",
+    "aliases": [],
+    "star": "地耗星",
+    "star_group": "地煞星",
+    "original_identity": "赌徒、闲汉",
+    "pre_liangshan_faction": "晁盖集团/生辰纲事件",
+    "liangshan_role": "机密传达",
+    "summary": "智取生辰纲参与者，后暴露事件",
+    "tags": []
+  },
+  {
+    "id": "h107",
+    "rank": 107,
+    "name": "时迁",
+    "nickname": "鼓上蚤",
+    "aliases": [],
+    "star": "地贼星",
+    "star_group": "地煞星",
+    "original_identity": "盗墓贼、飞贼",
+    "pre_liangshan_faction": "祝家庄线索",
+    "liangshan_role": "机密传达",
+    "summary": "因偷鸡引发祝家庄战事，后多次立侦察奇功",
+    "tags": []
+  },
+  {
+    "id": "h108",
+    "rank": 108,
+    "name": "段景住",
+    "nickname": "金毛犬",
+    "aliases": [],
+    "star": "地狗星",
+    "star_group": "地煞星",
+    "original_identity": "盗马贼",
+    "pre_liangshan_faction": "曾头市线索",
+    "liangshan_role": "步军将校",
+    "summary": "盗得照夜玉狮子，引出曾头市与晁盖之死",
+    "tags": [
+      "曾头市",
+      "步军"
+    ]
+  }
+]

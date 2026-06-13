@@ -1,0 +1,131 @@
+.search-filter-container {
+  background: rgba(20, 20, 20, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.search-box {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 16px;
+  background: rgba(40, 40, 40, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+  color: #e0d5b7;
+  font-size: 14px;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+}
+
+.search-input::placeholder {
+  color: rgba(224, 213, 183, 0.5);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: rgba(212, 175, 55, 0.8);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+.filter-toggle {
+  padding: 10px 20px;
+  background: rgba(201, 80, 45, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+  color: #e0d5b7;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+  transition: all 0.3s ease;
+}
+
+.filter-toggle:hover {
+  background: rgba(201, 80, 45, 1);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+.filters-panel {
+  padding-top: 16px;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.filter-group {
+  margin-bottom: 16px;
+}
+
+.filter-group label {
+  display: block;
+  color: #d4af37;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  background: rgba(40, 40, 40, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+  color: #e0d5b7;
+  font-size: 14px;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.rank-input {
+  width: 60px;
+  padding: 6px 8px;
+  background: rgba(40, 40, 40, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+  color: #e0d5b7;
+  font-size: 14px;
+  text-align: center;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e0d5b7;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+}
+
+.checkbox-label input[type="checkbox"] {
+  cursor: pointer;
+  accent-color: #d4af37;
+}
+
+.reset-button {
+  padding: 8px 16px;
+  background: rgba(74, 144, 201, 0.6);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+  color: #e0d5b7;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+  transition: all 0.3s ease;
+}
+
+.reset-button:hover {
+  background: rgba(74, 144, 201, 0.8);
+  box-shadow: 0 0 8px rgba(74, 144, 201, 0.5);
+}

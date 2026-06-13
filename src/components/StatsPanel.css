@@ -1,0 +1,64 @@
+.stats-panel {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 120px;
+  background: rgba(20, 20, 20, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.3);
+  transform: translateY(-2px);
+}
+
+.stat-card.tiangang {
+  border-color: rgba(201, 80, 45, 0.4);
+}
+
+.stat-card.tiangang:hover {
+  border-color: rgba(201, 80, 45, 0.8);
+  box-shadow: 0 4px 16px rgba(201, 80, 45, 0.4);
+}
+
+.stat-card.disha {
+  border-color: rgba(74, 144, 201, 0.4);
+}
+
+.stat-card.disha:hover {
+  border-color: rgba(74, 144, 201, 0.8);
+  box-shadow: 0 4px 16px rgba(74, 144, 201, 0.4);
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #a0a0a0;
+  margin-bottom: 8px;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #d4af37;
+  font-family: 'STKaiti', 'KaiTi', '楷体', serif;
+}
+
+.stat-card.tiangang .stat-value {
+  color: #c9502d;
+}
+
+.stat-card.disha .stat-value {
+  color: #4a90c9;
+}
